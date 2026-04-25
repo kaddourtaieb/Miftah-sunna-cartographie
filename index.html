@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cartes mentales interactives pour memoriser et reviser les 50 hadiths de Nawawi et d'Ibn Rajab. Chaque hadith schematise par ses themes et principes. Un projet de l'Institut Miftah.">
+<meta name="theme-color" content="#2d7d4b">
+<meta property="og:title" content="Cartographie de la Sunna - Institut Miftah">
+<meta property="og:description" content="Cartes mentales interactives pour memoriser les 50 hadiths de Nawawi et Ibn Rajab.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunna.institutmiftah.com">
+<title>Cartographie de la Sunna - Institut Miftah</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="site-header">
+  <a href="https://institutmiftah.com">
+    <img src="assets/logo.png" alt="Institut Miftah">
+  </a>
+</div>
+
+<div class="hero">
+  <div class="hero-bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>
+  <h1>Cartographie <span>de la Sunna</span></h1>
+  <p class="hero-sub">Cartes mentales interactives pour memoriser et reviser les hadiths prophetiques. Les 42 hadiths de l'Imam al-Nawawi, enrichis des 8 complements d'Ibn Rajab al-Hanbali.</p>
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">50</span><span class="stat-label">hadiths</span></div>
+    <div class="stat"><span class="stat-num">8</span><span class="stat-label">familles thematiques</span></div>
+    <div class="stat"><span class="stat-num" id="available-count">50</span><span class="stat-label">disponibles</span></div>
+  </div>
+</div>
+
+<div class="hadith-card-intro">
+  <div class="hadith-card-intro-inner">
+    <div class="ar-text">عَنْ أَبِي هُرَيْرَةَ رضي الله عنه أَنَّ النَّبِيَّ ﷺ قَالَ:<br>« مَنْ حَفِظَ عَلَى أُمَّتِي أَرْبَعِينَ حَدِيثًا مِنْ أَمْرِ دِينِهَا، بَعَثَهُ اللَّهُ فَقِيهًا، وَكُنْتُ لَهُ شَافِعًا وَشَهِيدًا يَوْمَ القِيَامَةِ »</div>
+    <p class="fr-text">Le Prophete ﷺ a dit : « Celui qui preserve pour ma communaute quarante hadiths concernant sa religion, Allah le ressuscitera comme un faqih, et je serai pour lui un intercesseur et un temoin au Jour de la Resurrection. »</p>
+    <p class="source">Hadith rapporte par plusieurs voies · Cite par Nawawi en introduction de son recueil</p>
+  </div>
+</div>
+
+<div class="search-bar">
+  <input type="text" id="search-input" placeholder="Rechercher un hadith..." autocomplete="off">
+  <div id="search-count" class="search-count"></div>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 1 — FONDATIONS -->
+<div class="section-title">
+  <h2>Fondations de la religion</h2>
+  <div class="ar-section">أُصُولُ الدِّين</div>
+  <p>Les quatre hadiths qui posent les principes metaphysiques et ethiques fondamentaux de l'Islam : l'intention, la structure de la religion, ses piliers, et le destin.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-01-mindmap.html"><div class="card-stripe" style="background:#2d7d4b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#2d7d4b;"><span class="num">1</span></div><div class="card-meta"><h3>Les intentions</h3><span class="ar-name">النيات</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Les actes ne valent que par les intentions.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-02-mindmap.html"><div class="card-stripe" style="background:#2d7d4b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#2d7d4b;"><span class="num">2</span></div><div class="card-meta"><h3>Hadith de Jibril</h3><span class="ar-name">جبريل</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Islam, iman, ihsan : les trois niveaux.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-03-mindmap.html"><div class="card-stripe" style="background:#2d7d4b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#2d7d4b;"><span class="num">3</span></div><div class="card-meta"><h3>Les cinq piliers</h3><span class="ar-name">أركان الإسلام</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">L'Islam est bati sur cinq piliers.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-04-mindmap.html"><div class="card-stripe" style="background:#2d7d4b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#2d7d4b;"><span class="num">4</span></div><div class="card-meta"><h3>La creation et le destin</h3><span class="ar-name">الخلق والقدر</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Les etapes embryonnaires et le qadar.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 2 — PILIERS DE L'ISLAM -->
+<div class="section-title">
+  <h2>Piliers de l'Islam</h2>
+  <div class="ar-section">أَرْكَانُ الإِسْلام</div>
+  <p>Ces hadiths detaillent l'application concrete de la religion : suivre la Sunna, distinguer le licite de l'illicite, conseiller sincerement, combattre le shirk, respecter les commandements.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-05-mindmap.html"><div class="card-stripe" style="background:#c8984a;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c8984a;"><span class="num">5</span></div><div class="card-meta"><h3>Rejet de l'innovation</h3><span class="ar-name">رد البدعة</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Celui qui innove dans notre affaire.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-06-mindmap.html"><div class="card-stripe" style="background:#c8984a;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c8984a;"><span class="num">6</span></div><div class="card-meta"><h3>Halal et haram</h3><span class="ar-name">الحلال والحرام</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Le licite et l'illicite sont clairs.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-07-mindmap.html"><div class="card-stripe" style="background:#c8984a;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c8984a;"><span class="num">7</span></div><div class="card-meta"><h3>Le conseil sincere</h3><span class="ar-name">النصيحة</span><div class="card-source">Muslim</div></div></div><p class="card-desc">La religion est naṣiha.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-08-mindmap.html"><div class="card-stripe" style="background:#c8984a;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c8984a;"><span class="num">8</span></div><div class="card-meta"><h3>La shahada</h3><span class="ar-name">الشهادة</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Ordre de combattre pour le tawhid.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-09-mindmap.html"><div class="card-stripe" style="background:#c8984a;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c8984a;"><span class="num">9</span></div><div class="card-meta"><h3>La capacite</h3><span class="ar-name">الاستطاعة</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Evitez ce qui est interdit, faites ce que vous pouvez.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 3 — LICITE ET ILLICITE -->
+<div class="section-title">
+  <h2>Licite et illicite</h2>
+  <div class="ar-section">الحَلَالُ وَالحَرَام</div>
+  <p>La distinction entre ce qui nourrit spirituellement et ce qui corrompt : purete de la nourriture, purete du cœur face au doute, purete du temps et de l'attention.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-10-mindmap.html"><div class="card-stripe" style="background:#3a8fc2;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#3a8fc2;"><span class="num">10</span></div><div class="card-meta"><h3>La subsistance pure</h3><span class="ar-name">الطيب</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Allah est bon et n'accepte que ce qui est bon.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-11-mindmap.html"><div class="card-stripe" style="background:#3a8fc2;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#3a8fc2;"><span class="num">11</span></div><div class="card-meta"><h3>Le doute</h3><span class="ar-name">الشك</span><div class="card-source">Tirmidhi · Nasa'i</div></div></div><p class="card-desc">Laisse ce qui te laisse dans le doute.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-12-mindmap.html"><div class="card-stripe" style="background:#3a8fc2;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#3a8fc2;"><span class="num">12</span></div><div class="card-meta"><h3>Delaisser le superflu</h3><span class="ar-name">ترك ما لا يعني</span><div class="card-source">Tirmidhi</div></div></div><p class="card-desc">Delaisser ce qui ne nous concerne pas.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 4 — FOI ET DESTIN -->
+<div class="section-title">
+  <h2>Foi et destin</h2>
+  <div class="ar-section">الإِيمَانُ وَالقَدَر</div>
+  <p>L'approfondissement de la foi interieure, le rapport a Allah, a la communaute et au destin : fraternite, sacralite de la vie, maitrise de la langue et de la colere, crainte et confiance.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-13-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">13</span></div><div class="card-meta"><h3>L'amour fraternel</h3><span class="ar-name">المحبة</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Aimer pour son frere ce qu'on aime pour soi.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-14-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">14</span></div><div class="card-meta"><h3>Sacralite du sang</h3><span class="ar-name">حرمة الدم</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Le sang du musulman n'est licite que dans 3 cas.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-15-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">15</span></div><div class="card-meta"><h3>La langue et la foi</h3><span class="ar-name">اللسان والإيمان</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Qu'il parle bien ou qu'il se taise.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-16-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">16</span></div><div class="card-meta"><h3>La colere</h3><span class="ar-name">الغضب</span><div class="card-source">Bukhari</div></div></div><p class="card-desc">Ne te mets pas en colere.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-17-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">17</span></div><div class="card-meta"><h3>L'excellence universelle</h3><span class="ar-name">الإحسان</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Allah a prescrit l'ihsan en toute chose.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-18-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">18</span></div><div class="card-meta"><h3>La taqwa</h3><span class="ar-name">التقوى</span><div class="card-source">Tirmidhi</div></div></div><p class="card-desc">Crains Allah ou que tu sois.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-19-mindmap.html"><div class="card-stripe" style="background:#7b5ea7;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#7b5ea7;"><span class="num">19</span></div><div class="card-meta"><h3>Conseil a Ibn Abbas</h3><span class="ar-name">وصية ابن عباس</span><div class="card-source">Tirmidhi</div></div></div><p class="card-desc">O jeune homme, preserve Allah...</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 5 — EXCELLENCE MORALE -->
+<div class="section-title">
+  <h2>Excellence morale</h2>
+  <div class="ar-section">الأَخْلَاقُ وَالإِحْسَان</div>
+  <p>La pratique quotidienne de l'ethique prophetique : pudeur, droiture, observance, purete, generosite, bonne moralite, et crainte d'Allah comme testament.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-20-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">20</span></div><div class="card-meta"><h3>La pudeur</h3><span class="ar-name">الحياء</span><div class="card-source">Bukhari</div></div></div><p class="card-desc">La pudeur fait partie de la foi.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-21-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">21</span></div><div class="card-meta"><h3>La droiture</h3><span class="ar-name">الاستقامة</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Dis : j'ai cru en Allah, puis sois droit.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-22-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">22</span></div><div class="card-meta"><h3>Chemin du Paradis</h3><span class="ar-name">طريق الجنة</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Accomplis les obligations, evite les interdits.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-23-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">23</span></div><div class="card-meta"><h3>La purete</h3><span class="ar-name">الطهور</span><div class="card-source">Muslim</div></div></div><p class="card-desc">La purete est la moitie de la foi.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-24-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">24</span></div><div class="card-meta"><h3>Hadith qudsi</h3><span class="ar-name">حديث قدسي</span><div class="card-source">Muslim</div></div></div><p class="card-desc">J'ai interdit l'injustice a Moi-meme.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-25-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">25</span></div><div class="card-meta"><h3>Les riches et les pauvres</h3><span class="ar-name">الأغنياء والفقراء</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Les riches ont emporte les recompenses.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-26-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">26</span></div><div class="card-meta"><h3>L'aumone universelle</h3><span class="ar-name">الصدقة</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Chaque articulation requiert une sadaqa.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-27-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">27</span></div><div class="card-meta"><h3>Birr et ithm</h3><span class="ar-name">البر والإثم</span><div class="card-source">Muslim</div></div></div><p class="card-desc">La piete c'est la bonne moralite.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-28-mindmap.html"><div class="card-stripe" style="background:#0eb290;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#0eb290;"><span class="num">28</span></div><div class="card-meta"><h3>Testament du Prophete</h3><span class="ar-name">الوصية</span><div class="card-source">Tirmidhi · Abu Dawud</div></div></div><p class="card-desc">Je vous recommande la crainte d'Allah.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 6 — CHEMIN SPIRITUEL -->
+<div class="section-title">
+  <h2>Chemin spirituel</h2>
+  <div class="ar-section">سَبِيلُ السَّائِرِين</div>
+  <p>Le parcours concret du croyant vers Allah : actes menant au Paradis, limites divines, detachement du monde, principes d'equite, commanderie du bien, fraternite et solidarite.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-29-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">29</span></div><div class="card-meta"><h3>Route du Paradis</h3><span class="ar-name">طريق الجنة</span><div class="card-source">Tirmidhi</div></div></div><p class="card-desc">Un acte qui me fasse entrer au Paradis.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-30-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">30</span></div><div class="card-meta"><h3>Les limites divines</h3><span class="ar-name">حدود الله</span><div class="card-source">Daraqutni</div></div></div><p class="card-desc">Allah a fixe des obligations.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-31-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">31</span></div><div class="card-meta"><h3>Le zuhd</h3><span class="ar-name">الزهد</span><div class="card-source">Ibn Majah</div></div></div><p class="card-desc">Renonce a ce monde, Allah t'aimera.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-32-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">32</span></div><div class="card-meta"><h3>Pas de prejudice</h3><span class="ar-name">لا ضرر</span><div class="card-source">Ibn Majah</div></div></div><p class="card-desc">La ḍarar wa la ḍirar.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-33-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">33</span></div><div class="card-meta"><h3>La preuve</h3><span class="ar-name">البينة</span><div class="card-source">Bayhaqi</div></div></div><p class="card-desc">La preuve incombe au demandeur.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-34-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">34</span></div><div class="card-meta"><h3>Changer le mal</h3><span class="ar-name">تغيير المنكر</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Qui voit un mal, qu'il le change.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-35-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">35</span></div><div class="card-meta"><h3>La fraternite</h3><span class="ar-name">الأخوة</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Ne soyez pas envieux, ne vous hassez pas.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-36-mindmap.html"><div class="card-stripe" style="background:#d4783b;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#d4783b;"><span class="num">36</span></div><div class="card-meta"><h3>Soulager autrui</h3><span class="ar-name">تفريج الكرب</span><div class="card-source">Muslim</div></div></div><p class="card-desc">Qui soulage un croyant d'une detresse.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 7 — PRINCIPES JURIDIQUES UNIVERSELS -->
+<div class="section-title">
+  <h2>Principes juridiques universels</h2>
+  <div class="ar-section">القَوَاعِدُ الكُلِّيَّة</div>
+  <p>Les hadiths qui posent des regles de portee universelle : multiplication des bonnes actions, amour d'Allah, clemence juridique, etre etranger en ce monde, soumission a la Revelation, etendue du pardon.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-37-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">37</span></div><div class="card-meta"><h3>Bonnes et mauvaises actions</h3><span class="ar-name">الحسنات والسيئات</span><div class="card-source">Bukhari · Muslim</div></div></div><p class="card-desc">Allah a ecrit les actions.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-38-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">38</span></div><div class="card-meta"><h3>Les allies d'Allah</h3><span class="ar-name">الولاية</span><div class="card-source">Bukhari</div></div></div><p class="card-desc">Celui qui est hostile a un de Mes allies.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-39-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">39</span></div><div class="card-meta"><h3>Erreur et oubli</h3><span class="ar-name">الخطأ والنسيان</span><div class="card-source">Ibn Majah</div></div></div><p class="card-desc">Allah a pardonne : erreur, oubli, contrainte.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-40-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">40</span></div><div class="card-meta"><h3>L'etranger en ce monde</h3><span class="ar-name">الغريب</span><div class="card-source">Bukhari</div></div></div><p class="card-desc">Sois dans ce monde comme un etranger.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-41-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">41</span></div><div class="card-meta"><h3>Soumission a la Revelation</h3><span class="ar-name">اتباع الوحي</span><div class="card-source">Baghawi</div></div></div><p class="card-desc">Nul n'aura la foi tant que...</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-42-mindmap.html"><div class="card-stripe" style="background:#c25b6e;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#c25b6e;"><span class="num">42</span></div><div class="card-meta"><h3>L'etendue du pardon</h3><span class="ar-name">سعة المغفرة</span><div class="card-source">Tirmidhi</div></div></div><p class="card-desc">O fils d'Adam, tant que tu M'invoques.</p></a>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- FAMILLE 8 — COMPLÉMENTS IBN RAJAB -->
+<div class="section-title">
+  <h2>Complements d'Ibn Rajab</h2>
+  <div class="ar-section">زَوَائِدُ ابْنِ رَجَب</div>
+  <p>Les 8 hadiths ajoutes par l'Imam Ibn Rajab al-Hanbali (m. 795 H) aux 42 de Nawawi, pour completer les principes juridiques essentiels du recueil.</p>
+</div>
+<div class="hadith-grid">
+  <a class="hadith-card available" href="hadith-nawawi-43-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">43</span></div><div class="card-meta"><h3>Les héritages</h3><span class="ar-name">الفرائض</span><div class="card-source">Bukhārī · Muslim</div></div></div><p class="card-desc">Attribuez les parts successorales.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-44-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">44</span></div><div class="card-meta"><h3>L'allaitement</h3><span class="ar-name">الرضاعة</span><div class="card-source">Bukhārī · Muslim</div></div></div><p class="card-desc">L'allaitement établit la parenté.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-45-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">45</span></div><div class="card-meta"><h3>Tout enivrant interdit</h3><span class="ar-name">كل مسكر</span><div class="card-source">Bukhārī · Muslim</div></div></div><p class="card-desc">Toute boisson enivrante est illicite.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-46-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">46</span></div><div class="card-meta"><h3>L'islam efface le passé</h3><span class="ar-name">هدم ما قبله</span><div class="card-source">Muslim</div></div></div><p class="card-desc">L'islam, la hijra et le ḥajj effacent.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-47-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">47</span></div><div class="card-meta"><h3>La sobriété</h3><span class="ar-name">البطن</span><div class="card-source">Tirmidhī</div></div></div><p class="card-desc">Pas de pire récipient que le ventre plein.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-48-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">48</span></div><div class="card-meta"><h3>Les actes réguliers</h3><span class="ar-name">أدومها</span><div class="card-source">Bukhārī · Muslim</div></div></div><p class="card-desc">Actes réguliers > grands ponctuels.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-49-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">49</span></div><div class="card-meta"><h3>Sept à l'ombre</h3><span class="ar-name">السبعة</span><div class="card-source">Bukhārī · Muslim</div></div></div><p class="card-desc">Sept types sous l'ombre d'Allah.</p></a>
+  <a class="hadith-card available" href="hadith-nawawi-50-mindmap.html"><div class="card-stripe" style="background:#8b5a3c;"></div><span class="ready-badge">✓ Disponible</span><div class="card-top"><div class="card-number" style="background:#8b5a3c;"><span class="num">50</span></div><div class="card-meta"><h3>Taqwa + bonne action</h3><span class="ar-name">اتق الله</span><div class="card-source">Tirmidhī</div></div></div><p class="card-desc">Crains Allah, répare, bon caractère.</p></a>
+</div>
+
+<div class="footer">
+  <div class="footer-ar">مَنْ حَفِظَ عَلَى أُمَّتِي أَرْبَعِينَ حَدِيثًا</div>
+  <p>Cartographie de la Sunna · <a href="https://sunna.institutmiftah.com">sunna.institutmiftah.com</a><br>
+  Un projet de l'<a href="https://institutmiftah.com">Institut Miftah</a> · 50 hadiths de Nawawi et Ibn Rajab</p>
+</div>
+
+<script>
+(function() {
+  var input = document.getElementById('search-input');
+  var countEl = document.getElementById('search-count');
+  if (!input) return;
+
+  input.addEventListener('input', function() {
+    var query = this.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('.hadith-card');
+    var visible = 0;
+
+    cards.forEach(function(card) {
+      var text = card.textContent.toLowerCase();
+      var match = !query || text.indexOf(query) !== -1;
+      card.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+
+    var sections = document.querySelectorAll('.section-title, .gold-line');
+    sections.forEach(function(el) {
+      var next = el.nextElementSibling;
+      while (next && !next.classList.contains('hadith-grid') && !next.classList.contains('section-title')) {
+        next = next.nextElementSibling;
+      }
+      if (next && next.classList.contains('hadith-grid')) {
+        var hasVisible = next.querySelector('.hadith-card:not([style*="display: none"])');
+        el.style.display = hasVisible ? '' : 'none';
+      }
+    });
+
+    if (query) {
+      countEl.textContent = visible + ' resultat' + (visible !== 1 ? 's' : '');
+    } else {
+      countEl.textContent = '';
+    }
+  });
+
+  // Empecher les cartes "a venir" d'etre cliquables
+  document.querySelectorAll('.hadith-card.coming-soon').forEach(function(card) {
+    card.addEventListener('click', function(e) {
+      e.preventDefault();
+    });
+  });
+})();
+</script>
+<script src="assets/script.js"></script>
+</body>
+</html>
